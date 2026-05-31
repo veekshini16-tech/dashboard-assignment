@@ -1,0 +1,204 @@
+/* ==========================================================================
+   1. Core Dashboard Widget Card Layout
+   ========================================================================== */
+
+.widget-card {
+  background: #ffffff;
+  border-radius: 12px;
+  min-height: 280px;
+  padding: 24px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Card Title Header */
+.widget-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 16px 0;
+}
+
+/* Card Close/Remove Button */
+.close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: #94a3b8;
+  transition: color 0.15s ease;
+}
+
+.close-btn:hover {
+  color: #ef4444;
+}
+
+/* ==========================================================================
+   2. Chart and Side-by-Side Legend Layout (CSPM & CWPP Sections)
+   ========================================================================== */
+
+.chart-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  width: 100%;
+}
+
+/* Inner Donut Text Setup */
+.donut-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.center-text {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.center-text h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.center-text span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Chart Legend Setup */
+.chart-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #334155;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Empty State / No Graph Data Styling */
+.empty-state {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   3. "Add Widget" Layout Button
+   ========================================================================== */
+
+.add-widget-card {
+  background: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  min-height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.add-widget-card:hover {
+  background: #f1f5f9;
+}
+
+.add-widget-card button {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   4. Registry Scan Section (Progress Bars & Labels)
+   ========================================================================== */
+
+.risk-section {
+  margin-top: 12px;
+}
+
+.risk-section h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0 0 16px 0;
+}
+
+.risk-bar {
+  display: flex;
+  height: 14px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 16px 0;
+  background-color: #f1f5f9;
+}
+
+/* Exact hex color profiles extracted from your original mockup images */
+.risk-bar .critical { background: #b91c1c; } /* Dark Red */
+.risk-bar .high     { background: #ea580c; } /* Dark Orange */
+.risk-bar .medium   { background: #eab308; } /* Yellow-Gold */
+.risk-bar .low      { background: #cbd5e1; } /* Light Slate Gray */
+
+/* Distribution Label Layout */
+.risk-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #475569;
+}
+
+/* ==========================================================================
+   5. Configuration / Modals / Checkboxes
+   ========================================================================== */
+
+.widget-checkbox-list {
+  margin-top: 20px;
+}
+
+.widget-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.widget-checkbox label {
+  font-size: 14px;
+  color: #334155;
+}
